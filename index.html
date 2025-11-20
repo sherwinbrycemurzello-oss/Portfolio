@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bryce Murzello | Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="noise-cover" aria-hidden="true"></div>
+    <header class="hero" id="home">
+      <nav class="nav">
+        <a class="nav__brand" href="#home">Bryce Murzello</a>
+        <button class="nav__toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav__links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#hobbies">Hobbies</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <section class="hero__content">
+        <div class="hero__text reveal">
+          <p class="eyebrow">First-year Computer Engineering Student</p>
+          <h1>Hi, I’m Bryce Murzello.</h1>
+          <p class="tagline">
+            Crafting thoughtful digital experiences and exploring how business,
+            technology, and people intersect.
+          </p>
+          <div class="hero__cta">
+            <a class="btn primary" href="#contact">Let’s Connect</a>
+            <a class="btn ghost" href="#about">Learn More</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="orb"></div>
+          <div class="card">
+            <p>“We grow by learning, iterating, and sharing with others.”</p>
+            <span>— Bryce</span>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section about" id="about">
+        <div class="section__header reveal">
+          <p class="eyebrow">Get to Know Me</p>
+          <h2>About Me</h2>
+        </div>
+        <div class="about__grid">
+          <article class="about__card reveal">
+            <h3>Student & Explorer</h3>
+            <p>
+              I’m a first-year Computer Engineering student at Fr. Conceicao
+              Rodrigues College of Engineering. I love building projects, diving
+              into new technologies, and translating ideas into experiences that
+              feel effortless and premium.
+            </p>
+          </article>
+          <article class="about__card reveal">
+            <h3>Beyond the Code</h3>
+            <p>
+              Sports, dance, public speaking, and business all shape how I
+              approach software. I believe versatility and strong communication
+              lead to better products and more meaningful collaborations.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section__header reveal">
+          <p class="eyebrow">What I Bring</p>
+          <h2>Skills</h2>
+        </div>
+        <div class="skills__grid">
+          <article class="skill-card reveal">
+            <h3>Technical</h3>
+            <ul>
+              <li>HTML, CSS, JavaScript</li>
+              <li>Responsive UI Design</li>
+              <li>Git & GitHub</li>
+              <li>Problem Solving</li>
+              <li>Project Prototyping</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Soft Skills</h3>
+            <ul>
+              <li>Leadership & Collaboration</li>
+              <li>Public Speaking</li>
+              <li>Creative Strategy</li>
+              <li>Business Curiosity</li>
+              <li>Growth Mindset</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section hobbies" id="hobbies">
+        <div class="section__header reveal">
+          <p class="eyebrow">Joy & Balance</p>
+          <h2>Hobbies</h2>
+        </div>
+        <div class="hobbies__list">
+          <div class="hobby-card reveal">
+            <span>⚽</span>
+            <p>Playing competitive sports keeps me agile and disciplined.</p>
+          </div>
+          <div class="hobby-card reveal">
+            <span>💃</span>
+            <p>Dancing lets me express creativity and stay energized.</p>
+          </div>
+          <div class="hobby-card reveal">
+            <span>🎤</span>
+            <p>
+              Communication and public speaking help me share ideas clearly.
+            </p>
+          </div>
+          <div class="hobby-card reveal">
+            <span>📈</span>
+            <p>
+              Understanding businesses fuels how I think about products and
+              impact.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section__header reveal">
+          <p class="eyebrow">Let’s Talk</p>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__card reveal">
+            <h3>Contact Details</h3>
+            <ul>
+              <li><strong>Phone:</strong> <a href="tel:9137214837">9137214837</a></li>
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:aaryaasanap@gmail.com">aaryaasanap@gmail.com</a>
+              </li>
+              <li>
+                <strong>Instagram:</strong>
+                <a href="https://instagram.com/aaryasanap.exe" target="_blank" rel="noreferrer"
+                  >@aaryasanap.exe</a
+                >
+              </li>
+            </ul>
+          </div>
+          <form class="contact__card reveal" aria-label="Contact form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Enter your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="Enter your email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Share your ideas" required></textarea>
+            </label>
+            <button type="submit" class="btn primary">Send Message</button>
+            <p class="form-hint">This form is a live demo — hook it up to your favorite service.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Bryce Murzello. Built with focus and curiosity.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
